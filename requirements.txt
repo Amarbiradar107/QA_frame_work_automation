@@ -1,0 +1,10 @@
+selenium==4.34.2
+pytest==8.4.1
+pytest-html==4.1.1
+pytest-xdist==3.8.0
+webdriver-manager==4.0.2
+allure-pytest==2.15.0
+openpyxl==3.1.5
+pandas
+faker==37.4.2
+python-dotenv==1.1.1
