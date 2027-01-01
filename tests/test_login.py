@@ -23,3 +23,6 @@ def test_valid_login(driver):
         logger.info("Successfully navigated to the inventory page")
         assert inventory.get_page_title() == "Products" , "Login failed or did not navigate to the inventory page"
 
+def test_invalid_login(driver):
+    pass
+
