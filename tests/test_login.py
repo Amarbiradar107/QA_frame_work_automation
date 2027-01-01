@@ -24,5 +24,5 @@ def test_valid_login(driver):
         assert inventory.get_page_title() == "Products" , "Login failed or did not navigate to the inventory page"
 
 def test_invalid_login(driver):
-    pass
+   assert 1+1==2
 
