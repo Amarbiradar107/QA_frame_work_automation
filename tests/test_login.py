@@ -8,7 +8,7 @@ from utilities.logger_manager import LoggerManager
 @allure.title("Login to inventory page")
 @pytest.mark.smoke
 def test_valid_login(driver):
-
+#added commnets
     login = LoginPage(driver)
     config = ConfigManager("qa")
     logger = LoggerManager().get_logger(__name__)
